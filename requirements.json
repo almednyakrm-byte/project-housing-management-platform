@@ -1,0 +1,48 @@
+{
+  "project_name": "منصة إدارة مشاريع بناء سكني",
+  "project_type": "project_management",
+  "color_palette": "slate-900 and indigo-500",
+  "modules": [
+    "مشاريع",
+    "مواقع بناء",
+    "مواد بناء"
+  ],
+  "pages": [
+    "index",
+    "login",
+    "register",
+    "list_مشاريع",
+    "create_مشروع",
+    "view_مشروع",
+    "list_مواقع بناء",
+    "create_مواقع بناء",
+    "view_مواقع بناء",
+    "list_مواد بناء",
+    "create_مواد بناء",
+    "view_مواد بناء"
+  ],
+  "permissions": {
+    "guest": [
+      "login",
+      "register"
+    ],
+    "user": [
+      "index",
+      "list_مشاريع",
+      "list_مواقع بناء",
+      "list_مواد بناء"
+    ],
+    "admin": [
+      "index",
+      "list_مشاريع",
+      "list_مواقع بناء",
+      "list_مواد بناء",
+      "create_مشروع",
+      "create_مواقع بناء",
+      "create_مواد بناء",
+      "view_مشروع",
+      "view_مواقع بناء",
+      "view_مواد بناء"
+    ]
+  }
+}
